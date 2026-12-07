@@ -50,6 +50,8 @@ export const COMMAND_DOWNLOAD_PROJECT = 'sftpXavi.download.project';
 export const COMMAND_SYNC_LOCAL_TO_REMOTE = 'sftpXavi.sync.localToRemote';
 export const COMMAND_SYNC_REMOTE_TO_LOCAL = 'sftpXavi.sync.remoteToLocal';
 export const COMMAND_SYNC_BOTH_DIRECTIONS = 'sftpXavi.sync.bothDirections';
+export const COMMAND_MIRROR_LOCAL_TO_REMOTE = 'sftpXavi.mirror.localToRemote';
+export const COMMAND_MIRROR_REMOTE_TO_LOCAL = 'sftpXavi.mirror.remoteToLocal';
 
 export const COMMAND_DIFF = 'sftpXavi.diff';
 export const COMMAND_DIFF_ACTIVEFILE = 'sftpXavi.diff.activeFile';

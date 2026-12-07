@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+* Add **Mirror Local -> Remote** and **Mirror Remote -> Local** (command palette and folder context menu). They make the destination identical to the source: missing files are copied and files that only exist in the destination are deleted, whatever `syncOption` says. The usual confirmation listing what will be deleted still shows first. Files matched by `ignore` are never deleted. The regular Sync commands are unchanged.
+* Fix the `sftp.json` schema showing `true` as the default for every `syncOption` flag. They all default to off.
+
 ## 2.3.0 - 2026-10-04
 
 * Add **SFTP Xavi: Check for Updates**. It looks at the latest GitHub release and says which version you have and whether a newer one exists. When one does, a notification offers **Update** (downloads the release VSIX, checks it against the checksum GitHub publishes for it, and installs it), **Skip this version**, or **Remind later** (postpones 7 days).

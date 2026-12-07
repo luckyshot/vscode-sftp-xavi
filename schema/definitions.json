@@ -76,23 +76,23 @@
         "properties": {
           "delete": {
             "type": "boolean",
-            "description": "Delete extraneous files from dest dirs.",
-            "default": true
+            "description": "Delete extraneous files from dest dirs. The Mirror commands always do this, whatever this setting says.",
+            "default": false
           },
           "skipCreate": {
             "type": "boolean",
             "description": "Skip creating new files on dest.",
-            "default": true
+            "default": false
           },
           "ignoreExisting": {
             "type": "boolean",
             "description": "Skip updating files that exist on dest.",
-            "default": true
+            "default": false
           },
           "update": {
             "type": "boolean",
             "description": "Update the dest only if a newer version is on the src filesystem.",
-            "default": true
+            "default": false
           }
         }
       },

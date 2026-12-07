@@ -250,6 +250,16 @@
         "category": "SFTP Xavi"
       },
       {
+        "command": "sftpXavi.mirror.localToRemote",
+        "title": "Mirror Local -> Remote",
+        "category": "SFTP Xavi"
+      },
+      {
+        "command": "sftpXavi.mirror.remoteToLocal",
+        "title": "Mirror Remote -> Local",
+        "category": "SFTP Xavi"
+      },
+      {
         "command": "sftpXavi.diff",
         "title": "Diff with Remote",
         "category": "SFTP Xavi"
@@ -401,6 +411,14 @@
           "when": "sftpXavi.enabled"
         },
         {
+          "command": "sftpXavi.mirror.localToRemote",
+          "when": "sftpXavi.enabled"
+        },
+        {
+          "command": "sftpXavi.mirror.remoteToLocal",
+          "when": "sftpXavi.enabled"
+        },
+        {
           "command": "sftpXavi.diff.activeFile",
           "when": "sftpXavi.enabled"
         },
@@ -525,6 +543,16 @@
         {
           "command": "sftpXavi.sync.bothDirections",
           "group": "sftpXavi.sync@3",
+          "when": "sftpXavi.enabled && explorerResourceIsFolder"
+        },
+        {
+          "command": "sftpXavi.mirror.localToRemote",
+          "group": "sftpXavi.sync@4",
+          "when": "sftpXavi.enabled && explorerResourceIsFolder"
+        },
+        {
+          "command": "sftpXavi.mirror.remoteToLocal",
+          "group": "sftpXavi.sync@5",
           "when": "sftpXavi.enabled && explorerResourceIsFolder"
         },
         {
